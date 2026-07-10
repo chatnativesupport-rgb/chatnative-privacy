@@ -1,97 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ChatNative — Privacy Policy</title>
-<style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    background: #f9fafb;
-    color: #1a1a2e;
-    line-height: 1.7;
-    padding: 40px 20px;
-  }
-  .container { max-width: 720px; margin: 0 auto; background: #fff; border-radius: 16px; padding: 48px; box-shadow: 0 2px 20px rgba(0,0,0,0.07); }
-  .logo { display: flex; align-items: center; gap: 12px; margin-bottom: 40px; }
-  .logo-icon { width: 40px; height: 40px; background: #5a5f7a; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 22px; font-weight: 700; }
-  .logo-text { font-size: 20px; font-weight: 700; color: #1a1a2e; }
-  h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
-  .updated { font-size: 13px; color: #9ca3af; margin-bottom: 36px; }
-  h2 { font-size: 17px; font-weight: 700; margin: 32px 0 10px; color: #1a1a2e; }
-  p { font-size: 15px; color: #374151; margin-bottom: 12px; }
-  ul { padding-left: 20px; margin-bottom: 12px; }
-  li { font-size: 15px; color: #374151; margin-bottom: 6px; }
-  a { color: #5a5f7a; }
-  .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #f3f4f6; font-size: 13px; color: #9ca3af; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — ChatNative for WhatsApp</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #1a1a2e; line-height: 1.7; }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    h2 { font-size: 18px; margin-top: 36px; color: #3a3a5c; }
+    p, li { font-size: 15px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    th, td { text-align: left; padding: 10px 14px; border: 1px solid #ddd; font-size: 14px; }
+    th { background: #f5f5fa; font-weight: 600; }
+    .updated { color: #888; font-size: 14px; margin-bottom: 32px; }
+    a { color: #5b5bf7; }
+  </style>
 </head>
 <body>
-<div class="container">
-  <div class="logo">
-    <div class="logo-icon">C</div>
-    <div class="logo-text">ChatNative</div>
-  </div>
 
-  <h1>Privacy Policy</h1>
-  <div class="updated">Last updated: March 2026</div>
+<h1>Privacy Policy — ChatNative for WhatsApp</h1>
+<p class="updated">Last updated: July 2026</p>
 
-  <p>ChatNative ("we", "our", or "the extension") is a Chrome browser extension that helps expats translate and improve messages in real time. This Privacy Policy explains what data we collect, how we use it, and your rights.</p>
+<h2>1. What data we collect</h2>
+<ul>
+  <li><strong>Message text</strong>: text you choose to translate or improve is sent to our server for processing. We do not store message content after processing.</li>
+  <li><strong>Voice audio</strong>: audio you record for voice cloning is sent to our server and forwarded to Cartesia AI to create a voice profile. The voice profile (an ID, not the raw audio) is stored in our database.</li>
+  <li><strong>Email address</strong>: if you sign in with Google, your email is used to manage your subscription and sync your voice profile across devices.</li>
+  <li><strong>Device ID</strong>: a randomly generated identifier used to associate your voice profile if you use the extension without signing in.</li>
+  <li><strong>Usage events</strong>: anonymized events (e.g. "feature used", "error occurred") are collected to monitor service health. No message content is included.</li>
+</ul>
 
-  <h2>1. Data We Collect</h2>
-  <p>We collect the minimum data necessary to operate the extension:</p>
-  <ul>
-    <li><strong>Device ID</strong> — a randomly generated anonymous identifier stored locally, used to track free usage limits. It is never linked to your identity.</li>
-    <li><strong>User preferences</strong> — your native and target language, and optional promo code. Stored locally using Chrome storage sync.</li>
-    <li><strong>Text you submit</strong> — when you request a translation or improvement, the selected or typed text is sent to our backend for AI processing. We do not store this text after processing.</li>
-  </ul>
+<h2>2. How we use your data</h2>
+<ul>
+  <li>To provide translation, text improvement, and voice synthesis features.</li>
+  <li>To manage your subscription and enforce usage limits.</li>
+  <li>To restore your voice profile when you reinstall the extension.</li>
+  <li>To monitor service performance and fix errors.</li>
+</ul>
 
-  <h2>2. Data We Do NOT Collect</h2>
-  <ul>
-    <li>We do not collect your name, email, or any personal identifiers</li>
-    <li>We do not track your browsing history or the pages you visit</li>
-    <li>We do not sell or share your data with third parties</li>
-    <li>We do not store the text of your messages after processing</li>
-  </ul>
+<h2>3. Data sharing — third parties</h2>
+<p>We share data with the following third parties solely to provide the service:</p>
+<table>
+  <thead>
+    <tr><th>Party</th><th>Purpose</th><th>Data shared</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>OpenAI</strong> (openai.com)</td><td>Text translation and audio transcription</td><td>Message text, audio files</td></tr>
+    <tr><td><strong>Cartesia AI</strong> (cartesia.ai)</td><td>Voice cloning and text-to-speech synthesis</td><td>Voice recordings, synthesized text</td></tr>
+    <tr><td><strong>Cloudflare</strong> (cloudflare.com)</td><td>Server infrastructure and data storage</td><td>All processed data passes through Cloudflare Workers and is stored in Cloudflare KV</td></tr>
+    <tr><td><strong>Stripe</strong> (stripe.com)</td><td>Payment processing</td><td>Email address, subscription status</td></tr>
+    <tr><td><strong>Google</strong> (google.com)</td><td>Authentication (Sign in with Google)</td><td>OAuth token, email address</td></tr>
+  </tbody>
+</table>
+<p>We do not sell your data. We do not share data with advertisers.</p>
 
-  <h2>3. How We Use Your Data</h2>
-  <ul>
-    <li>Device ID is used solely to enforce free usage limits (30 requests)</li>
-    <li>Text is sent to OpenAI's API for translation and improvement processing</li>
-    <li>Language preferences are used to personalize translation direction</li>
-  </ul>
+<h2>4. Data storage and retention</h2>
+<ul>
+  <li>Message text is processed in real time and not stored after the response is returned.</li>
+  <li>Voice profile ID is stored in Cloudflare KV and in your browser's local storage until you delete it (the "Re-record voice" button removes it from all locations including Cartesia's servers).</li>
+  <li>Usage events are stored for up to 90 days for monitoring purposes.</li>
+  <li>Payment and subscription data is managed by Stripe and subject to Stripe's privacy policy.</li>
+</ul>
 
-  <h2>4. Third-Party Services</h2>
-  <p>ChatNative uses the following third-party services:</p>
-  <ul>
-    <li><strong>OpenAI API</strong> — for AI-powered translation and text improvement. Text you submit is processed according to <a href="https://openai.com/privacy" target="_blank">OpenAI's Privacy Policy</a>.</li>
-    <li><strong>Resend</strong> — for sending support emails. Used only when you submit a support request.</li>
-  </ul>
+<h2>5. Your rights</h2>
+<p>You can delete your voice profile at any time using the "Re-record voice" button in the extension. This removes the voice from Cartesia's servers and from our database. To request deletion of any other data, contact us at <a href="mailto:chatnativesupport@gmail.com">chatnativesupport@gmail.com</a>.</p>
 
-  <h2>5. Data Storage</h2>
-  <p>Your preferences and device ID are stored locally in your browser using Chrome's built-in storage. We do not maintain a user database. Usage counters are stored on our backend (Cloudflare) and are tied only to your anonymous device ID.</p>
+<h2>6. Contact</h2>
+<p><a href="mailto:chatnativesupport@gmail.com">chatnativesupport@gmail.com</a></p>
 
-  <h2>6. Permissions</h2>
-  <p>The extension requests the following Chrome permissions:</p>
-  <ul>
-    <li><strong>activeTab</strong> — to inject the translation UI on the page you are viewing</li>
-    <li><strong>scripting</strong> — to display the translation panel and interact with text fields</li>
-    <li><strong>storage</strong> — to save your language preferences and device ID</li>
-    <li><strong>tabs</strong> — to open settings and support pages in new tabs</li>
-    <li><strong>host_permissions (all URLs)</strong> — to work on any website where you communicate, including WhatsApp Web, Telegram, and Gmail</li>
-  </ul>
-
-  <h2>7. Children's Privacy</h2>
-  <p>ChatNative is not directed at children under 13. We do not knowingly collect data from children.</p>
-
-  <h2>8. Changes to This Policy</h2>
-  <p>We may update this policy from time to time. The date at the top of this page reflects the latest revision.</p>
-
-  <h2>9. Contact</h2>
-  <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:chatnativesupport@gmail.com">chatnativesupport@gmail.com</a></p>
-
-  <div class="footer">© 2026 ChatNative. All rights reserved.</div>
-</div>
 </body>
 </html>
